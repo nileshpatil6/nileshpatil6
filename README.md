@@ -6,8 +6,6 @@ Final-year B.E. AI & Data Science student at S.G. Balekundari Institute of Techn
 
 I find real bugs by reading unfamiliar production code. **20 pull requests merged** into Google, Microsoft, Apple, Uber, OpenAI, Netflix, Hugging Face and SciPy, each one a defect reduced to a minimal fix with a regression test that fails before and passes after.
 
-Research intern at **IIT Guwahati** (UCC Lab, CSE) from September 2026.
-
 ---
 
 ## Flagship
