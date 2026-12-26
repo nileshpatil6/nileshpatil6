@@ -1,6 +1,6 @@
 # Nilesh S. Patil
 
-**Applied AI Engineer | Open Source Contributor**
+**Research Intern at PACE Lab, IIT Madras| Applied AI Engineer | Open Source Contributor**
 
 Final-year B.E. AI & Data Science student at S.G. Balekundari Institute of Technology, Belgaum. Research Intern at PACE Lab, IIT Madras (Sep to Dec 2026). Building and shipping since 2023.
 
